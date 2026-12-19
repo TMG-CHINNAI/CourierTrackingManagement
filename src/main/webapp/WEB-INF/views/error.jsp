@@ -1,0 +1,3 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CourierTrack</title><link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css"></head><body><div class="layout"><%@ include file="sidebar.jspf" %><main class="main-content"><section class="content-card empty"><p class="eyebrow">Request could not be completed</p><h1>Please check this request</h1><p><c:out value="${error}"/></p><a class="btn-primary" href="${pageContext.request.contextPath}/shipments/list">Return to shipments</a></section></main></div></body></html>

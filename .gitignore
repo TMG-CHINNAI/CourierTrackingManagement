@@ -1,0 +1,7 @@
+build/
+target/
+.metadata/
+*.class
+*.log
+.env
+src/main/webapp/WEB-INF/classes/
